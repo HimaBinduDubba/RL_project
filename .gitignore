@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch
+*.pth
+*.pt
+checkpoint/
+checkpoints/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment
+.env
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+results/*.json
+results/*.log
+results/*.csv
+results/*.png
+results/*.pdf
+results/stage*/
+!results/.gitkeep
+
+# Large data files (keep structure, not actual images)
+Indian Paintings_Final-20261120T062225Z-1-001/
+data/splits/
+!data/splits/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+temp/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# Cached data
+.cache/
+*.pkl
+*.pickle
+
+# Model checkpoints (too large for GitHub)
+*.pth
+*.h5
+*.onnx
+
+# Streamlit
+.streamlit/

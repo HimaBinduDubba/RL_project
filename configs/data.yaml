@@ -1,0 +1,43 @@
+dataset_name: indian_paintings
+dataset_root: c:\Users\Himabindu\Desktop\RL_project\Indian Paintings_Final-20261120T062225Z-1-001\Indian
+  Paintings_Final
+num_classes: 14
+class_names:
+- bhil
+- cheriyal
+- chittara
+- gond
+- kalamkari
+- kalighat
+- madhubani
+- pahari
+- pattachitra
+- pichwai
+- santhal
+- tanjore
+- thangka
+- warli
+splits:
+  train: c:\Users\Himabindu\Desktop\RL_project\data\splits\train.json
+  val: c:\Users\Himabindu\Desktop\RL_project\data\splits\val.json
+  test: c:\Users\Himabindu\Desktop\RL_project\data\splits\test.json
+train_subsets:
+  10pc: c:\Users\Himabindu\Desktop\RL_project\data\splits\train_subset_10pc.json
+  20pc: c:\Users\Himabindu\Desktop\RL_project\data\splits\train_subset_20pc.json
+  50pc: c:\Users\Himabindu\Desktop\RL_project\data\splits\train_subset_50pc.json
+  full: c:\Users\Himabindu\Desktop\RL_project\data\splits\train_subset_full.json
+normalization:
+  mean:
+  - 0.5954214930534363
+  - 0.5192934274673462
+  - 0.4649059772491455
+  std:
+  - 0.3180312514305115
+  - 0.3173922896385193
+  - 0.32561391592025757
+  computed_from: 500 training images
+split_seed: 42
+split_ratios:
+  train: 0.7
+  val: 0.15
+  test: 0.15
