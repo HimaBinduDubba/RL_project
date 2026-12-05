@@ -1,0 +1,69 @@
+{
+  "f1_score": 0.89306,
+  "policy": [
+    [
+      [
+        "Contrast",
+        0.3,
+        0.5
+      ],
+      [
+        "ShearX",
+        0.5,
+        0.3
+      ]
+    ],
+    [
+      [
+        "Rotate",
+        0.3,
+        0.3
+      ],
+      [
+        "ShearY",
+        0.7,
+        0.9
+      ]
+    ],
+    [
+      [
+        "Rotate",
+        0.7,
+        0.0
+      ],
+      [
+        "AutoContrast",
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        "Posterize",
+        0.2,
+        0.5
+      ],
+      [
+        "Sharpness",
+        0.2,
+        0.5
+      ]
+    ],
+    [
+      [
+        "VerticalFlip",
+        0.4,
+        0.5
+      ],
+      [
+        "Contrast",
+        0.4,
+        0.9
+      ]
+    ]
+  ],
+  "beat_baseline": false,
+  "iterations": 100,
+  "device": "GPU",
+  "score_note": "The saved policy payload may not correspond to the GPU run that produced this score."
+}

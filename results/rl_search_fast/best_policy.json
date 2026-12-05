@@ -1,0 +1,73 @@
+{
+  "policy": {
+    "sub_policies": [
+      [
+        {
+          "op": "TranslateX",
+          "prob": 0.1,
+          "mag": 3
+        },
+        {
+          "op": "Cutout",
+          "prob": 0.8,
+          "mag": 4
+        }
+      ],
+      [
+        {
+          "op": "Solarize",
+          "prob": 0.2,
+          "mag": 5
+        },
+        {
+          "op": "TranslateX",
+          "prob": 0.8,
+          "mag": 8
+        }
+      ],
+      [
+        {
+          "op": "TranslateX",
+          "prob": 0.2,
+          "mag": 7
+        },
+        {
+          "op": "AutoContrast",
+          "prob": 0.8,
+          "mag": 2
+        }
+      ],
+      [
+        {
+          "op": "Brightness",
+          "prob": 0.8,
+          "mag": 3
+        },
+        {
+          "op": "Rotate",
+          "prob": 0.6,
+          "mag": 0
+        }
+      ],
+      [
+        {
+          "op": "Equalize",
+          "prob": 0.3,
+          "mag": 8
+        },
+        {
+          "op": "HorizontalFlip",
+          "prob": 0.4,
+          "mag": 9
+        }
+      ]
+    ]
+  },
+  "f1_score": 0.130898777410594,
+  "baseline_f1": 0.5756,
+  "iterations": 10,
+  "policies_per_iteration": 5,
+  "total_evaluations": 50,
+  "epochs_per_evaluation": 10,
+  "total_time_hours": 2.167819302148289
+}

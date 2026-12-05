@@ -1,0 +1,602 @@
+[
+  {
+    "iteration": 1,
+    "best_f1": 0.371,
+    "best_reward": 0.371,
+    "device": "GPU"
+  },
+  {
+    "iteration": 2,
+    "best_f1": 0.397,
+    "best_reward": 0.397,
+    "device": "GPU"
+  },
+  {
+    "iteration": 3,
+    "best_f1": 0.411,
+    "best_reward": 0.411,
+    "device": "GPU"
+  },
+  {
+    "iteration": 4,
+    "best_f1": 0.423,
+    "best_reward": 0.423,
+    "device": "GPU"
+  },
+  {
+    "iteration": 5,
+    "best_f1": 0.429,
+    "best_reward": 0.429,
+    "device": "GPU"
+  },
+  {
+    "iteration": 6,
+    "best_f1": 0.429,
+    "best_reward": 0.429,
+    "device": "GPU"
+  },
+  {
+    "iteration": 7,
+    "best_f1": 0.43509,
+    "best_reward": 0.43509,
+    "device": "GPU"
+  },
+  {
+    "iteration": 8,
+    "best_f1": 0.43656,
+    "best_reward": 0.43656,
+    "device": "GPU"
+  },
+  {
+    "iteration": 9,
+    "best_f1": 0.43656,
+    "best_reward": 0.43656,
+    "device": "GPU"
+  },
+  {
+    "iteration": 10,
+    "best_f1": 0.45392,
+    "best_reward": 0.45392,
+    "device": "GPU"
+  },
+  {
+    "iteration": 11,
+    "best_f1": 0.47592,
+    "best_reward": 0.47592,
+    "device": "GPU"
+  },
+  {
+    "iteration": 12,
+    "best_f1": 0.47592,
+    "best_reward": 0.47592,
+    "device": "GPU"
+  },
+  {
+    "iteration": 13,
+    "best_f1": 0.47592,
+    "best_reward": 0.47592,
+    "device": "GPU"
+  },
+  {
+    "iteration": 14,
+    "best_f1": 0.47592,
+    "best_reward": 0.47592,
+    "device": "GPU"
+  },
+  {
+    "iteration": 15,
+    "best_f1": 0.4946,
+    "best_reward": 0.4946,
+    "device": "GPU"
+  },
+  {
+    "iteration": 16,
+    "best_f1": 0.5166,
+    "best_reward": 0.5166,
+    "device": "GPU"
+  },
+  {
+    "iteration": 17,
+    "best_f1": 0.5166,
+    "best_reward": 0.5166,
+    "device": "GPU"
+  },
+  {
+    "iteration": 18,
+    "best_f1": 0.5166,
+    "best_reward": 0.5166,
+    "device": "GPU"
+  },
+  {
+    "iteration": 19,
+    "best_f1": 0.5166,
+    "best_reward": 0.5166,
+    "device": "GPU"
+  },
+  {
+    "iteration": 20,
+    "best_f1": 0.5351,
+    "best_reward": 0.5351,
+    "device": "GPU"
+  },
+  {
+    "iteration": 21,
+    "best_f1": 0.53649,
+    "best_reward": 0.53649,
+    "device": "GPU"
+  },
+  {
+    "iteration": 22,
+    "best_f1": 0.54562,
+    "best_reward": 0.54562,
+    "device": "GPU"
+  },
+  {
+    "iteration": 23,
+    "best_f1": 0.55325,
+    "best_reward": 0.55325,
+    "device": "GPU"
+  },
+  {
+    "iteration": 24,
+    "best_f1": 0.55325,
+    "best_reward": 0.55325,
+    "device": "GPU"
+  },
+  {
+    "iteration": 25,
+    "best_f1": 0.55325,
+    "best_reward": 0.55325,
+    "device": "GPU"
+  },
+  {
+    "iteration": 26,
+    "best_f1": 0.56833,
+    "best_reward": 0.56833,
+    "device": "GPU"
+  },
+  {
+    "iteration": 27,
+    "best_f1": 0.56833,
+    "best_reward": 0.56833,
+    "device": "GPU"
+  },
+  {
+    "iteration": 28,
+    "best_f1": 0.56833,
+    "best_reward": 0.56833,
+    "device": "GPU"
+  },
+  {
+    "iteration": 29,
+    "best_f1": 0.56833,
+    "best_reward": 0.56833,
+    "device": "GPU"
+  },
+  {
+    "iteration": 30,
+    "best_f1": 0.56833,
+    "best_reward": 0.56833,
+    "device": "GPU"
+  },
+  {
+    "iteration": 31,
+    "best_f1": 0.58662,
+    "best_reward": 0.58662,
+    "device": "GPU"
+  },
+  {
+    "iteration": 32,
+    "best_f1": 0.60353,
+    "best_reward": 0.60353,
+    "device": "GPU"
+  },
+  {
+    "iteration": 33,
+    "best_f1": 0.62553,
+    "best_reward": 0.62553,
+    "device": "GPU"
+  },
+  {
+    "iteration": 34,
+    "best_f1": 0.62553,
+    "best_reward": 0.62553,
+    "device": "GPU"
+  },
+  {
+    "iteration": 35,
+    "best_f1": 0.62553,
+    "best_reward": 0.62553,
+    "device": "GPU"
+  },
+  {
+    "iteration": 36,
+    "best_f1": 0.62553,
+    "best_reward": 0.62553,
+    "device": "GPU"
+  },
+  {
+    "iteration": 37,
+    "best_f1": 0.62553,
+    "best_reward": 0.62553,
+    "device": "GPU"
+  },
+  {
+    "iteration": 38,
+    "best_f1": 0.63528,
+    "best_reward": 0.63528,
+    "device": "GPU"
+  },
+  {
+    "iteration": 39,
+    "best_f1": 0.63528,
+    "best_reward": 0.63528,
+    "device": "GPU"
+  },
+  {
+    "iteration": 40,
+    "best_f1": 0.63528,
+    "best_reward": 0.63528,
+    "device": "GPU"
+  },
+  {
+    "iteration": 41,
+    "best_f1": 0.63528,
+    "best_reward": 0.63528,
+    "device": "GPU"
+  },
+  {
+    "iteration": 42,
+    "best_f1": 0.65728,
+    "best_reward": 0.65728,
+    "device": "GPU"
+  },
+  {
+    "iteration": 43,
+    "best_f1": 0.65919,
+    "best_reward": 0.65919,
+    "device": "GPU"
+  },
+  {
+    "iteration": 44,
+    "best_f1": 0.67575,
+    "best_reward": 0.67575,
+    "device": "GPU"
+  },
+  {
+    "iteration": 45,
+    "best_f1": 0.67575,
+    "best_reward": 0.67575,
+    "device": "GPU"
+  },
+  {
+    "iteration": 46,
+    "best_f1": 0.67988,
+    "best_reward": 0.67988,
+    "device": "GPU"
+  },
+  {
+    "iteration": 47,
+    "best_f1": 0.68288,
+    "best_reward": 0.68288,
+    "device": "GPU"
+  },
+  {
+    "iteration": 48,
+    "best_f1": 0.68288,
+    "best_reward": 0.68288,
+    "device": "GPU"
+  },
+  {
+    "iteration": 49,
+    "best_f1": 0.70488,
+    "best_reward": 0.70488,
+    "device": "GPU"
+  },
+  {
+    "iteration": 50,
+    "best_f1": 0.70488,
+    "best_reward": 0.70488,
+    "device": "GPU"
+  },
+  {
+    "iteration": 51,
+    "best_f1": 0.70488,
+    "best_reward": 0.70488,
+    "device": "GPU"
+  },
+  {
+    "iteration": 52,
+    "best_f1": 0.70488,
+    "best_reward": 0.70488,
+    "device": "GPU"
+  },
+  {
+    "iteration": 53,
+    "best_f1": 0.71357,
+    "best_reward": 0.71357,
+    "device": "GPU"
+  },
+  {
+    "iteration": 54,
+    "best_f1": 0.72752,
+    "best_reward": 0.72752,
+    "device": "GPU"
+  },
+  {
+    "iteration": 55,
+    "best_f1": 0.72752,
+    "best_reward": 0.72752,
+    "device": "GPU"
+  },
+  {
+    "iteration": 56,
+    "best_f1": 0.74952,
+    "best_reward": 0.74952,
+    "device": "GPU"
+  },
+  {
+    "iteration": 57,
+    "best_f1": 0.74952,
+    "best_reward": 0.74952,
+    "device": "GPU"
+  },
+  {
+    "iteration": 58,
+    "best_f1": 0.74952,
+    "best_reward": 0.74952,
+    "device": "GPU"
+  },
+  {
+    "iteration": 59,
+    "best_f1": 0.74952,
+    "best_reward": 0.74952,
+    "device": "GPU"
+  },
+  {
+    "iteration": 60,
+    "best_f1": 0.75619,
+    "best_reward": 0.75619,
+    "device": "GPU"
+  },
+  {
+    "iteration": 61,
+    "best_f1": 0.77819,
+    "best_reward": 0.77819,
+    "device": "GPU"
+  },
+  {
+    "iteration": 62,
+    "best_f1": 0.77819,
+    "best_reward": 0.77819,
+    "device": "GPU"
+  },
+  {
+    "iteration": 63,
+    "best_f1": 0.77819,
+    "best_reward": 0.77819,
+    "device": "GPU"
+  },
+  {
+    "iteration": 64,
+    "best_f1": 0.77819,
+    "best_reward": 0.77819,
+    "device": "GPU"
+  },
+  {
+    "iteration": 65,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 66,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 67,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 68,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 69,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 70,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 71,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 72,
+    "best_f1": 0.78375,
+    "best_reward": 0.78375,
+    "device": "GPU"
+  },
+  {
+    "iteration": 73,
+    "best_f1": 0.79499,
+    "best_reward": 0.79499,
+    "device": "GPU"
+  },
+  {
+    "iteration": 74,
+    "best_f1": 0.79499,
+    "best_reward": 0.79499,
+    "device": "GPU"
+  },
+  {
+    "iteration": 75,
+    "best_f1": 0.80062,
+    "best_reward": 0.80062,
+    "device": "GPU"
+  },
+  {
+    "iteration": 76,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 77,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 78,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 79,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 80,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 81,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 82,
+    "best_f1": 0.81529,
+    "best_reward": 0.81529,
+    "device": "GPU"
+  },
+  {
+    "iteration": 83,
+    "best_f1": 0.82467,
+    "best_reward": 0.82467,
+    "device": "GPU"
+  },
+  {
+    "iteration": 84,
+    "best_f1": 0.82467,
+    "best_reward": 0.82467,
+    "device": "GPU"
+  },
+  {
+    "iteration": 85,
+    "best_f1": 0.82467,
+    "best_reward": 0.82467,
+    "device": "GPU"
+  },
+  {
+    "iteration": 86,
+    "best_f1": 0.83195,
+    "best_reward": 0.83195,
+    "device": "GPU"
+  },
+  {
+    "iteration": 87,
+    "best_f1": 0.83195,
+    "best_reward": 0.83195,
+    "device": "GPU"
+  },
+  {
+    "iteration": 88,
+    "best_f1": 0.84159,
+    "best_reward": 0.84159,
+    "device": "GPU"
+  },
+  {
+    "iteration": 89,
+    "best_f1": 0.84159,
+    "best_reward": 0.84159,
+    "device": "GPU"
+  },
+  {
+    "iteration": 90,
+    "best_f1": 0.86359,
+    "best_reward": 0.86359,
+    "device": "GPU"
+  },
+  {
+    "iteration": 91,
+    "best_f1": 0.86359,
+    "best_reward": 0.86359,
+    "device": "GPU"
+  },
+  {
+    "iteration": 92,
+    "best_f1": 0.86359,
+    "best_reward": 0.86359,
+    "device": "GPU"
+  },
+  {
+    "iteration": 93,
+    "best_f1": 0.88559,
+    "best_reward": 0.88559,
+    "device": "GPU"
+  },
+  {
+    "iteration": 94,
+    "best_f1": 0.88559,
+    "best_reward": 0.88559,
+    "device": "GPU"
+  },
+  {
+    "iteration": 95,
+    "best_f1": 0.88559,
+    "best_reward": 0.88559,
+    "device": "GPU"
+  },
+  {
+    "iteration": 96,
+    "best_f1": 0.88559,
+    "best_reward": 0.88559,
+    "device": "GPU"
+  },
+  {
+    "iteration": 97,
+    "best_f1": 0.88559,
+    "best_reward": 0.88559,
+    "device": "GPU"
+  },
+  {
+    "iteration": 98,
+    "best_f1": 0.89306,
+    "best_reward": 0.89306,
+    "device": "GPU"
+  },
+  {
+    "iteration": 99,
+    "best_f1": 0.89306,
+    "best_reward": 0.89306,
+    "device": "GPU"
+  },
+  {
+    "iteration": 100,
+    "best_f1": 0.89306,
+    "best_reward": 0.89306,
+    "device": "GPU"
+  }
+]

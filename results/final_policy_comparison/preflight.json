@@ -1,0 +1,16 @@
+{
+  "status": "preflight",
+  "timestamp_local": "2026-11-27 11:43:30",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "cuda_device_count": 0,
+  "policy_file": "results\\rl_search_realistic\\best_policy.json",
+  "epochs": 30,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "policy_valid": false,
+  "error": "Magnitude for Contrast must be an integer level from 0 to 9."
+}

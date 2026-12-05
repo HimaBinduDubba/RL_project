@@ -86,3 +86,6 @@ logs/
 
 # Streamlit
 .streamlit/
+
+# Large archives (exceed GitHub 100MB limit)
+*.zip

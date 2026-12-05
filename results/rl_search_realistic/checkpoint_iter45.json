@@ -1,0 +1,6 @@
+{
+  "iteration": 45,
+  "best_reward": 0.67575,
+  "best_f1": 0.67575,
+  "device": "GPU"
+}
