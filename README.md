@@ -18,14 +18,35 @@ This project implements a Reinforcement Learning system that automatically disco
 
 ## Results
 
-| Method | F1 Score | Improvement |
-|--------|----------|-------------|
+### Baselines (full training split, validation macro-F1)
+
+| Method | F1 Score | vs. No Augmentation |
+|--------|----------|---------------------|
 | No Augmentation (Baseline) | 0.5756 | - |
 | AutoAugment | 0.4353 | -24.4% |
 | Random Augmentation | 0.4564 | -20.7% |
-| **RL Discovered (Ours)** | **0.5891** | **+2.3%** |
 
-**Key Finding:** Standard augmentations hurt Indian art classification. RL-discovered policies preserve artistic features while improving generalization.
+Source: `results/baselines.csv` (72 runs: 6 strategies × 4 data sizes × 3 seeds).
+
+### RL policy search (100 iterations, GPU)
+
+| Metric | Value |
+|--------|-------|
+| Best search-time validation macro-F1 | **0.89306** (iteration 100) |
+| F1 at iteration 1 | 0.37100 |
+| F1 at iteration 5 | 0.42900 |
+
+Source: `results/rl_search_realistic/search_history.json` and `checkpoint_iter1.json` … `checkpoint_iter100.json`.
+
+**How to read the 0.89306:** it is the reward the RL search uses. Each candidate policy trains a small CNN (in `run_rl_colab_maximum.py`, the likely source: full training split, 30 epochs, 64×64 images) and is scored on the validation set, and 0.89306 is the best score seen across about 500 candidates. It is **not directly comparable** to the 0.5756 baseline, which is a different CNN (ProxyCNN at 96×96 in `experiments/baselines.py`, not ResNet-18). The model and input size differ, and taking the best of many candidates scored on the same validation set inflates the number.
+
+### Status of the RL vs. baseline comparison
+
+The paired ResNet-18 comparison (same splits, seeds and training budget, scored on the held-out test set) has **not been run yet**. `run_final_policy_comparison.py` is ready to run on a GPU (e.g. Colab). It replays the saved policy with the search's own operations (`src/search_policy_ops.py`). Instructions are in `results/final_policy_comparison/README.md`. Note that `best_policy.json` records `beat_baseline: false` and says the saved policy may not be the exact one behind the 0.89306 search score, so the comparison tests *that saved policy*.
+
+**Key finding so far:** standard augmentations (AutoAugment, random) hurt Indian-art classification relative to no augmentation. Whether the RL-discovered policy beats the no-augmentation baseline remains open until the paired comparison is run.
+
+Earlier, smaller RL runs: a 10-iteration run (`results/rl_search_fast/`, F1 0.1309) and a 20-iteration CPU run on 20% of the data (F1 0.2744, see `WHY_RL_DIDNT_WIN.md`). Those are separate runs from the 100-iteration GPU search.
 
 ## Architecture
 

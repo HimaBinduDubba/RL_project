@@ -1414,10 +1414,10 @@ def train_pipeline():
     ],
     ...
   ],
-  "f1_score": 0.6234,
-  "iteration_found": 47,
-  "baseline_f1": 0.5756,
-  "beat_baseline": true,
+  "f1_score": 0.89306,
+  "iterations": 100,
+  "device": "GPU",
+  "beat_baseline": false,
   "timestamp": "2026-11-26T08:00:10"
 }
 ```

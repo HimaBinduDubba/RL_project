@@ -237,7 +237,7 @@ Progress bar appears:
 │                                                            │
 │ ┌─────────────┐  ┌─────────────┐                         │
 │ │Initial Best │  │ Final Best  │                         │
-│ │   0.1523    │  │   0.5891    │  +0.4368               │
+│ │   0.3710    │  │   0.8931    │  +0.5221               │
 │ └─────────────┘  └─────────────┘                         │
 └────────────────────────────────────────────────────────────┘
 ```
@@ -277,8 +277,8 @@ Green success message: "Controller successfully learned to favor beneficial oper
 **Top** - Green success box:
 ```
 ┌────────────────────────────────────────────────────────────┐
-│ ✓ Best Policy Performance: F1 = 0.5891                    │
-│   (exceeds baseline of 0.5756)                             │
+│ Best search score: F1 = 0.8931 (ProxyCNN, validation)     │
+│   final comparison vs. 0.5756 baseline: pending            │
 └────────────────────────────────────────────────────────────┘
 ```
 
@@ -329,7 +329,7 @@ Green success message: "Controller successfully learned to favor beneficial oper
 │    └────────────────────────────────────────               │
 │     None  Auto  Rand Triv     RL                          │
 │                                                            │
-│ Green success: "2.3% improvement over best baseline"      │
+│ Note: final RL vs. baseline comparison pending            │
 └────────────────────────────────────────────────────────────┘
 ```
 

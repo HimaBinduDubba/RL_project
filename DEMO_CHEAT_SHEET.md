@@ -48,15 +48,15 @@
 
 ### 5️⃣ BEST POLICY RESULTS  
 **What**: Final discovered policy  
-**Say**: "RL achieved F1 = 0.5891, beats baseline!"  
+**Say**: "The RL search reached F1 = 0.893, its best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search); the paired ResNet-18 test (policy vs. no augmentation, same setup) is still pending."  
 **Expand**: Sub-policy 1 to show structure  
-**Bar chart**: Blue bar (RL) is highest  
-**Point**: "2.3% improvement over best baseline"
+**Note**: Don't call the search score a win over the baseline. They are measured differently  
+**Point**: "Search score rose from 0.371 at iteration 1 to 0.893 at iteration 100"
 
 ---
 
 ## 🎯 One-Sentence Summary
-> "Built AI system using Reinforcement Learning to automatically discover optimal image augmentation for Indian paintings, beating standard methods by 2.3%"
+> "Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the search score rose from 0.371 to 0.893, and the final comparison against the no-augmentation baseline is pending."
 
 ---
 
@@ -66,8 +66,8 @@
 - **17** augmentation operations
 - **72** baseline experiments
 - **0.5756** baseline F1 (to beat)
-- **0.5891** RL-discovered F1 (improvement!)
-- **2.3%** improvement
+- **0.893** best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search); not directly comparable to 0.5756
+- RL vs. baseline final comparison: pending
 
 ---
 
@@ -112,7 +112,7 @@ streamlit run professional_app.py --server.port 8504
 **1:00-2:00** Section 2: Show Rotate augmentation + comparison grid  
 **2:00-3:00** Section 3: "72 experiments, best was none at 0.5756"  
 **3:00-4:00** Section 4: Run simulation, show learning  
-**4:00-5:00** Section 5: "RL discovered 0.5891, beats all baselines"
+**4:00-5:00** Section 5: "RL search reached 0.893; final comparison with the baseline is pending"
 
 ---
 

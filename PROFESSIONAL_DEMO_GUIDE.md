@@ -219,7 +219,7 @@ policies for Indian art classification."
 
 [Show policy structure]
 [Show comparison chart]
-[Emphasize 2.3% improvement]
+[Explain the 0.371 → 0.893 search progress and that the final comparison is pending]
 [Conclude with implications]
 ```
 
@@ -274,8 +274,8 @@ policies for Indian art classification."
 - "100 iterations, 1000 policies tested"
 
 ### Results
-- "Discovered policy: F1 = 0.5891"
-- "2.3% improvement over baseline"
+- "Best search score: F1 = 0.893 (best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search))"
+- "Final ResNet-18 comparison against the 0.5756 baseline: pending"
 - "Learned to prefer geometric transforms"
 - "Learned to avoid aggressive modifications"
 
