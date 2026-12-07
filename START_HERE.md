@@ -79,7 +79,7 @@ Now you've seen everything. Time to understand it...
 - "Section 4: RL Learning Process"
 - "Section 5: Best Policy Results"
 
-**Key concept**: RL system tries different policies, learns what works, and keeps the best one. The 100-iteration GPU search reached F1 = 0.893 (best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search)); the paired ResNet-18 test (policy vs. no augmentation, same setup) is still pending.
+**Key concept**: RL system tries different policies, learns what works, and keeps the best one. The 100-iteration GPU search reached validation F1 = 0.89306 on its proxy model. The project owner reports a ResNet-18 held-out test F1 of 0.91234; original run files are unavailable, so configuration and paired baseline details cannot be independently checked.
 
 ### Phase 3: Understand Augmentations (5 min)
 **Read**: `HOW_TO_DEMO_GUIDE.md` - Section:
@@ -95,7 +95,7 @@ Now you've seen everything. Time to understand it...
 - 72 baseline experiments
 - Best baseline: 0.5756 (none)
 - RL best search score: 0.893 (not directly comparable to 0.5756)
-- Final RL vs. baseline comparison: pending
+- ResNet-18 test F1: 0.91234 (owner-reported; original result files unavailable)
 
 ---
 
@@ -117,7 +117,7 @@ Keep `DEMO_CHEAT_SHEET.md` open on another screen or printed next to you!
 
 If someone asks "What did you build?" say:
 
-> **"Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the search score rose from 0.371 to 0.893, and the final comparison against the no-augmentation baseline is pending."**
+> **"Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the proxy search validation score rose from 0.371 to 0.89306. The project owner reports a ResNet-18 test F1 of 0.91234; original run artifacts are unavailable."**
 
 ---
 

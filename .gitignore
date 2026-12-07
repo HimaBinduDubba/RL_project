@@ -57,6 +57,8 @@ results/*.png
 results/*.pdf
 results/stage*/
 !results/.gitkeep
+!results/final_policy_comparison/owner_reported_result.json
+!results/roadmap_generated_results/results_summary.json
 
 # Large data files (keep structure, not actual images)
 Indian Paintings_Final-20261120T062225Z-1-001/

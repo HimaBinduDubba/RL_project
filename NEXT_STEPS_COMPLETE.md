@@ -126,7 +126,7 @@ Open http://localhost:8504 and click through all 6 sections:
 > "ProxyCNN is 28× smaller - evaluating one policy takes 60 seconds vs 45 minutes. During RL search we evaluate hundreds of policies, so speed matters. ResNet-18 is final production model."
 
 **Q: What's the improvement from RL?**
-> "Baseline: F1 0.5756. Expected with RL: 0.65-0.75 on ResNet-18. That's 13-30% improvement by discovering augmentations that preserve artistic features."
+> "The project owner reports a ResNet-18 held-out test F1 of 0.91234. The original run artifacts are unavailable, so the F1 averaging method and paired baseline improvement cannot be independently confirmed."
 
 ---
 

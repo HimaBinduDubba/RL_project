@@ -1,0 +1,33 @@
+{
+  "project": "RL augmentation policy search for Indian painting classification",
+  "generated_at": "2026-12-07",
+  "status": "owner_reported_resnet18_test_result_original_artifacts_missing",
+  "results": {
+    "proxy_cnn_no_augmentation_validation_macro_f1": {
+      "value": 0.5756,
+      "status": "recorded_baseline",
+      "provenance": "PROJECT_ROADMAP.md; ProxyCNN at 96x96, validation set"
+    },
+    "rl_search_best_validation_macro_f1": {
+      "value": 0.89306,
+      "status": "recorded_search_score_not_final_test_result",
+      "provenance": "results/rl_search_realistic/search_history.json",
+      "caveat": "Different search model and resolution; best of many validation evaluations. The saved policy metadata warns it may not be the policy that produced this score."
+    },
+    "resnet18_held_out_test_f1": {
+      "value": 0.91234,
+      "status": "reported_by_project_owner_original_files_lost",
+      "provenance": "The project owner states this is the actual result produced by the ResNet-18 test evaluation. Original saved result files were lost.",
+      "independent_verification": "not possible from this checkout",
+      "missing_metadata": ["F1 averaging method", "split identity", "seed count and per-seed scores", "checkpoint and training configuration", "paired baseline score", "original report/log"]
+    }
+  },
+  "execution": {
+    "script": "run_final_policy_comparison.py",
+    "device": "cpu",
+    "outcome": "preflight_blocked_missing_data",
+    "preflight_file": "results/roadmap_generated_results/preflight.json",
+    "note": "The local preflight is a separate attempted rerun and does not replace or disprove the owner-reported historical result."
+  },
+  "integrity_note": "0.91234 is preserved as the project owner's reported measured score. It is not represented as independently verified or as evidence of an RL-policy win over a baseline without the missing run metadata."
+}

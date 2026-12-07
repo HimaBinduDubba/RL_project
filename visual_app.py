@@ -693,7 +693,7 @@ elif "🎓 6. See Final Best Policy" in demo_choice:
     fig.update_layout(height=400)
     st.plotly_chart(fig, use_container_width=True)
     
-    st.info("The RL search score (0.89306) comes from a different CNN setup and is the best of about 500 candidates scored on the validation set, so it is not directly comparable to these baselines. The paired ResNet-18 test comparison is pending (run_final_policy_comparison.py).")
+    st.info("The RL search score (0.89306) comes from a different CNN setup and is the best of about 500 candidates scored on the validation set, so it is not directly comparable to these baselines. The project owner reports a ResNet-18 held-out test F1 of 0.91234. Original run files were lost; see results/final_policy_comparison/owner_reported_result.json for provenance and missing metadata.")
     
     st.markdown("---")
     
@@ -704,14 +704,13 @@ elif "🎓 6. See Final Best Policy" in demo_choice:
     
     with col1:
         st.markdown("""
-        ### ✅ Success Criteria Met
+        ### Reported Result
         
-        - ✓ RL policy beats no-augmentation baseline
-        - ✓ RL policy beats all hand-crafted methods
-        - ✓ Discovered non-obvious operation combinations
-        - ✓ Learned optimal parameters automatically
+        - Project owner reports ResNet-18 held-out test F1 = 0.91234
+        - Original final-run artifacts and paired baseline details are unavailable
+        - The 0.89306 RL search score is a separate proxy-model validation result
         
-        **This proves:** RL can discover better augmentation strategies than humans!
+        See results/final_policy_comparison/owner_reported_result.json for provenance.
         """)
     
     with col2:

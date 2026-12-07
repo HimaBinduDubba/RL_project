@@ -2,7 +2,9 @@
 
 ## Run status
 
-**Ready to run, not yet run.** No policy-versus-baseline test result exists yet.
+The project owner reports a ResNet-18 held-out test F1 of **0.91234**. The original output files were lost. The owner-reported value and its provenance are in `owner_reported_result.json`; this checkout does not preserve enough run metadata to reproduce or independently audit the number. In particular, the F1 averaging method and the paired baseline result are unknown.
+
+The comparison below remains the reproducible procedure for rerunning and completing the full policy-versus-baseline evaluation when the dataset and splits are restored. A local preflight attempt is recorded separately and was blocked because those inputs are not present in this checkout.
 
 `run_final_policy_comparison.py` trains one ResNet-18 per **arm** per seed, all from
 identical starting weights, on the same split, with the same epochs, optimizer and data order:

@@ -324,7 +324,7 @@ combined with Brightness at 70% probability and magnitude 4.
 [Point to comparison chart]
 
 Over 100 iterations the RL search score rose from 0.371 to 0.893.
-That is a search-time validation score, so the paired ResNet-18 test (policy vs. no augmentation, same setup) is still pending.
+That is a search-time validation score. The project owner separately reports a ResNet-18 held-out test F1 of 0.91234; the original final-run files and paired baseline details were lost.
 
 This proves that RL can discover better augmentation strategies than 
 traditional methods!"

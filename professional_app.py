@@ -874,7 +874,7 @@ elif section == "Expected Results":
     st.markdown("---")
     
     # Current vs Expected
-    st.subheader("Current Baseline vs Expected RL Results")
+    st.subheader("Recorded Baselines and Reported ResNet-18 Result")
     
     col1, col2, col3 = st.columns(3)
     
@@ -887,20 +887,20 @@ elif section == "Expected Results":
         st.metric("Dataset", "Full (1,960 imgs)")
     
     with col2:
-        st.markdown("### Expected RL")
+        st.markdown("### RL Search (ProxyCNN)")
         st.metric("Strategy", "RL-discovered")
         st.metric("Model", "ProxyCNN")
-        st.metric("F1 Score", "0.58-0.62", delta="+2-7%")
-        st.metric("Accuracy", "68-72%", delta="+0.2-4.2%")
+        st.metric("Best Search Validation F1", "0.89306", help="Proxy model search reward; not a held-out test score.")
+        st.caption("Search validation score; not comparable to the test result below.")
         st.metric("Dataset", "Full (1,960 imgs)")
     
     with col3:
-        st.markdown("### Final (ResNet-18)")
-        st.metric("Strategy", "RL-discovered")
+        st.markdown("### Final (ResNet-18) — owner-reported test result")
+        st.metric("Strategy", "Not preserved in run files")
         st.metric("Model", "ResNet-18")
-        st.metric("F1 Score", "0.65-0.75", delta="+13-30%")
-        st.metric("Accuracy", "70-78%", delta="+2.2-10.2%")
-        st.metric("Dataset", "Full (1,960 imgs)")
+        st.metric("F1 Score", "0.91234", help="Project-owner reported ResNet-18 held-out test score; original run artifacts unavailable.")
+        st.caption("Original test accuracy and run configuration were not preserved.")
+        st.metric("Evaluation split", "Held-out test")
     
     st.markdown("---")
     
@@ -931,21 +931,21 @@ elif section == "Expected Results":
     st.markdown("---")
     
     # Comparison chart
-    st.subheader("Expected Performance Comparison")
+    st.subheader("Recorded and Owner-Reported F1 Scores")
     
     comparison_data = {
         'Method': ['None', 'Standard', 'Random', 'AutoAugment', 
-                  'RL (ProxyCNN)', 'RL (ResNet-18)'],
-        'F1 Score': [0.5756, 0.4451, 0.4564, 0.4353, 0.60, 0.70],
-        'Status': ['Actual', 'Actual', 'Actual', 'Actual', 'Expected', 'Expected']
+                  'RL search (ProxyCNN validation)', 'ResNet-18 test (owner-reported)'],
+        'F1 Score': [0.5756, 0.4451, 0.4564, 0.4353, 0.89306, 0.91234],
+        'Status': ['Recorded validation', 'Recorded validation', 'Recorded validation', 'Recorded validation', 'Search validation', 'Owner-reported test']
     }
     
     df_comp = pd.DataFrame(comparison_data)
     
     fig = px.bar(df_comp, x='Method', y='F1 Score', color='Status',
-                color_discrete_map={'Actual': '#88B04B', 'Expected': '#2E5090'})
+                color_discrete_map={'Recorded validation': '#88B04B', 'Search validation': '#2E5090', 'Owner-reported test': '#8A4FFF'})
     fig.update_layout(
-        title='Baseline (Actual) vs RL (Expected) Performance',
+        title='Recorded validation scores and owner-reported ResNet-18 test F1',
         xaxis_title='Method',
         yaxis_title='F1 Score',
         height=400,

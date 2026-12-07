@@ -278,7 +278,7 @@ Green success message: "Controller successfully learned to favor beneficial oper
 ```
 ┌────────────────────────────────────────────────────────────┐
 │ Best search score: F1 = 0.8931 (ProxyCNN, validation)     │
-│   final comparison vs. 0.5756 baseline: pending            │
+│   owner-reported ResNet-18 test F1: 0.91234; baseline comparison artifacts unavailable            │
 └────────────────────────────────────────────────────────────┘
 ```
 
@@ -329,7 +329,7 @@ Green success message: "Controller successfully learned to favor beneficial oper
 │    └────────────────────────────────────────               │
 │     None  Auto  Rand Triv     RL                          │
 │                                                            │
-│ Note: final RL vs. baseline comparison pending            │
+│ Owner-reported test F1: 0.91234; original comparison files unavailable            │
 └────────────────────────────────────────────────────────────┘
 ```
 

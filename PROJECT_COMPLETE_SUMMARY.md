@@ -619,7 +619,7 @@ VISUAL_WALKTHROUGH.md             - Visual guide
 
 **Time Required:** 1 hour
 
-**Expected F1:** 0.60-0.65 (better than baseline ProxyCNN)
+**Reported ResNet-18 test F1:** 0.91234 (project-owner reported; original run artifacts unavailable; not directly comparable to the ProxyCNN validation baseline)
 
 **Command:** `python train_final_model.py`
 

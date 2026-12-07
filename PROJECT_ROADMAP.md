@@ -75,12 +75,12 @@ LSTM controller ──samples──▶ augmentation policy (5 sub-policies × 2 
 | Random-search control (`run_stage7.py`) | ⚠️ Code only, no results | — |
 | Final training with the best policy (`run_stage8.py`) | ⚠️ Code only. Policy loading is a TODO | — |
 | Stages 9–12 (data efficiency, ablations, analysis, report) | ⚠️ Code only, no results | — |
-| **Paired ResNet-18 test: policy vs. no augmentation** | 🟡 **Ready to run, not run** | — |
+| **ResNet-18 held-out test F1** | 🟡 **Owner-reported; original artifacts lost** | **0.91234**; run metadata and paired baseline unavailable |
 
 ### Reporting and tooling (latest round)
-- **Reports corrected.** The README, demo guides, slide notes and `visual_app.py` had claimed an RL score of **0.5891 (+2.3%)**, a number with no result file behind it. They now report the recorded 100-iteration result accurately and mark the final comparison as pending.
+- **Reports corrected.** The README, demo guides, slide notes and `visual_app.py` had claimed an RL score of **0.5891 (+2.3%)**, a number with no result file behind it. They now distinguish the recorded 100-iteration search score from the project owner's subsequently reported ResNet-18 test F1 of **0.91234**. The original final-run files are lost; the owner-reported score is documented separately and is not independently reproducible from this checkout.
 - **The baseline model is now described correctly.** The 0.5756 baseline is a **ProxyCNN at 96×96** (`experiments/baselines.py`), not ResNet-18.
-- **`run_final_policy_comparison.py` is ready to run on Colab:**
+- **`run_final_policy_comparison.py` is available for reruns on Colab:**
   - It replays the saved policy with the search's own operations (`src/search_policy_ops.py`, an exact copy of the search code). This is needed because the search's operations behave differently from `src/augmentations.py`.
   - `--data-root` reuses the original splits (remapping their paths) or builds a new 70/15/15 split.
   - It reports test macro-F1 as mean ± std per arm, per-seed differences, seeds won, and a paired t-test.
@@ -120,7 +120,7 @@ Source: `results/rl_search_realistic/search_history.json` and checkpoints.
 2. **Selection bias.** 0.893 is the **best of about 500 policies, all scored on the same validation set**. Picking the maximum of many noisy scores overstates how well the winner will do on new data.
 3. **Unclear policy.** `best_policy.json` records `beat_baseline: false` and notes the saved policy may not be the one that produced 0.893.
 
-**What's needed:** the paired test in §5 (same model, same split, same seeds, scored on the untouched test set) settles it.
+**What's needed:** the owner-reported ResNet-18 F1 of 0.91234 is now recorded, but without the lost run configuration and paired baseline it does not establish that the saved RL policy beat no augmentation. Reproduce the paired test in §5 (same model, same split, same seeds, scored on the untouched test set) to settle that claim.
 
 ---
 
@@ -129,7 +129,7 @@ Source: `results/rl_search_realistic/search_history.json` and checkpoints.
 In priority order. **Steps 1–2 are what's needed for a valid "beats the baseline" result.**
 
 ### Must do
-1. **Run the paired ResNet-18 comparison** (`run_final_policy_comparison.py`) on a Colab GPU. Use 3 seeds; 5 is better. By default it trains all five arms: no augmentation, RL policy, AutoAugment, RandAugment and TrivialAugment. That's about 5–10 h on a T4 for 3 seeds, or 2–4 h with `--arms baseline policy`.
+1. **Restore/reproduce the ResNet-18 comparison metadata** (`run_final_policy_comparison.py`) on a Colab GPU. The owner reports a test F1 of 0.91234, but the original output artifacts are lost. Recover the original logs/configuration if possible; otherwise rerun with 3 seeds (5 is better) and all comparison arms to produce auditable mean, standard deviation, and paired differences.
 2. **Report the standard-augmentation arms from that same run.** ✅ *Script support added.* The old baseline table is ProxyCNN-only. The script now trains torchvision's AutoAugment, RandAugment and TrivialAugment on the same ResNet-18 setup and reports the RL policy minus each of them, so the final table compares like with like.
 3. **Run the random-search control** (`run_stage7.py`) with the same evaluation budget as the RL search. This answers whether RL beat random sampling, and examiners will ask.
 

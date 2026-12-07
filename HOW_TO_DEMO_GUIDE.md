@@ -132,7 +132,7 @@ You built a **smart system** that uses **Artificial Intelligence** to automatica
 **What it shows**: The final discovered policy and how it compares
 
 **What to say**:
-> "After 100 iterations, the RL search reached a best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search) of 0.893. That is the score used to rank candidate policies, so it isn't directly comparable to the 0.5756 baseline; the paired ResNet-18 test (policy vs. no augmentation, same setup) is still pending."
+> "After 100 iterations, the RL search reached a best search-time validation F1 (ProxyCNN reward) of 0.89306. Separately, the project owner reports a ResNet-18 held-out test F1 of 0.91234. The original final-run files were lost, so the test setup and paired baseline comparison cannot be independently checked from this checkout."
 
 **The policy structure**:
 - **5 sub-policies** (expandable sections)
@@ -186,7 +186,7 @@ Go to Section 4 (RL Learning):
 
 ### **Minute 5: Final Results**
 Go to Section 5 (Best Policy):
-> "The search score climbed from 0.371 to 0.893 over 100 iterations. The next step is the paired ResNet-18 test against the baseline."
+> "The search validation score climbed from 0.371 to 0.89306 over 100 iterations. The project owner reports a ResNet-18 test F1 of 0.91234; original artifacts and paired baseline details are unavailable."
 
 ---
 
@@ -249,7 +249,7 @@ Go to Section 5 (Best Policy):
 ## Summary
 
 **Your project in one sentence:**
-> "Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the search score rose from 0.371 to 0.893, and the final comparison against the no-augmentation baseline is pending."
+> "Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the proxy search validation score rose from 0.371 to 0.893. The owner reports a ResNet-18 test F1 of 0.91234, with original comparison files unavailable."
 
 **Key achievements:**
 1. ✅ Implemented complete RL pipeline (12 stages)

@@ -99,7 +99,7 @@ Current files are in `results/rl_search_realistic/`:
 
 ## 8. Important limitations and inconsistencies
 
-- Earlier versions of the README and demo guides reported an uncorroborated RL score of **0.5891** with a "+2.3%" win over the baseline. These have been corrected to the recorded 100-iteration search result (**0.89306**, search-time validation F1) with the final baseline comparison marked as pending.
+- Earlier versions of the README and demo guides reported an uncorroborated RL score of **0.5891** with a "+2.3%" win over the baseline. These were corrected to the recorded 100-iteration search result (**0.89306**, proxy-model validation F1). The project owner now reports a ResNet-18 held-out test F1 of **0.91234**; the original result files were lost and the run details and paired baseline are unavailable in this checkout. See `results/final_policy_comparison/owner_reported_result.json`.
 - The 20-iteration notes describe CPU work; the user later reported a separate GPU run. They are different runs and their configurations or policies should not be mixed.
 - Detailed per-policy rewards, model state, training logs, and the verified GPU winning policy are unavailable in the current result artifacts.
 - The saved GPU score and the policy currently stored beside it are not verified to belong together.

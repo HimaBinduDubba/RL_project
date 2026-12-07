@@ -168,7 +168,7 @@ RL_project/
 **Action:** Train ResNet-18 with baseline strategy  
 **Config:** Full data, no augmentation, 30 epochs  
 **Time:** 1 hour  
-**Outcome:** Production-ready model (F1 ~0.60-0.65)  
+**Outcome:** The project owner reports a ResNet-18 test F1 of 0.91234; the original run artifacts and configuration are unavailable in this checkout.
 
 ---
 

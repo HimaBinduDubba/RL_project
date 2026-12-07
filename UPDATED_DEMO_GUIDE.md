@@ -17,9 +17,9 @@ The demo has been UPDATED with accurate, real information about your project!
 - ✅ **17 augmentation operations** - All implemented and working
 - ✅ **Training pipeline** - Complete with metrics, evaluation, etc.
 
-### READY BUT NOT RUN YET:
-- ⏸️ **RL search** (Stages 6-8) - Code complete, needs 10-15 hours to run
-- ⏸️ **Final ResNet-18 training** (Stages 9-12) - Ready after RL search
+### Reported experiment status:
+- ✅ **RL search** - 100-iteration GPU search results are recorded; search reward is validation F1, not final test F1
+- 🟡 **ResNet-18 test** - Owner-reported F1 = 0.91234; original result artifacts were lost, and run metadata is unavailable
 
 ---
 
@@ -96,18 +96,18 @@ Shows a **simulation** of how RL would learn
 ### **Section 6: Expected Results** ⭐ UPDATED!
 Shows **expected** outcomes when RL is run
 
-**Clearly labeled:** "RL search is implemented and ready but has not been executed yet."
+**Clearly labeled:** "RL search results are recorded; the owner reports a ResNet-18 test F1 of 0.91234. Original final-run artifacts are unavailable."
 
 Shows:
 - **Current Best**: None strategy, F1 = 0.5756
-- **Expected RL (ProxyCNN)**: F1 = 0.58-0.62 (+2-7%)
-- **Expected RL (ResNet-18)**: F1 = 0.65-0.75 (+13-30%)
+- **RL search (ProxyCNN reward)**: best validation F1 = 0.89306; not directly comparable to the baseline
+- **Owner-reported ResNet-18 test F1**: 0.91234 (original artifacts unavailable)
 - **Example policy structure** (5 sub-policies)
 - **Comparison chart** (actual vs expected)
 - **How to run** the RL search (code snippets)
 
 **What to say:**
-> "After completing baselines, the next step is running RL search. I expect to achieve F1 of 0.58-0.62 with ProxyCNN, and 0.65-0.75 with final ResNet-18 training. The system would discover dataset-specific augmentations that preserve artistic features. Here's how to run it..." (show the code)
+> "The 100-iteration search reached validation F1 0.89306 with its proxy model. The project owner reports a ResNet-18 held-out test F1 of 0.91234. The original test output was lost, so the run setup and paired baseline details are not available for independent checking."
 
 ---
 
@@ -127,11 +127,11 @@ Section 4:
 
 ### **Minute 4: What RL Would Do**
 Section 5:
-> "This simulation shows how RL would learn. Let me run it... See the blue line going up? The AI learns over iterations. It increases probability of helpful operations like Rotate, decreases harmful ones like Cutout. The actual implementation is ready to run."
+> "This screen is a presentation simulation, not a replay of the recorded search. The actual 100-iteration search history is saved separately in results/rl_search_realistic/search_history.json."
 
 ### **Minute 5: Expected Results**
 Section 6:
-> "After running RL search, I expect improvement. Current best: 0.5756. Expected with RL on ProxyCNN: 0.58-0.62. Final with ResNet-18: 0.65-0.75. That's 13-30% improvement. The RL system would discover policies that preserve artistic features while improving generalization."
+> "The project owner reports a ResNet-18 held-out test F1 of 0.91234. The original run files are unavailable, so the F1 averaging method, training configuration, and comparison with a ResNet-18 baseline were not preserved."
 
 ---
 
@@ -158,25 +158,25 @@ Section 6:
 - **Epochs**: 15 (ProxyCNN), 100 (ResNet-18)
 - **Image size**: 96×96 (ProxyCNN), 224×224 (ResNet-18)
 
-### RL System (Ready, Not Run):
+### RL System (Search Run Recorded):
 - **Algorithm**: REINFORCE (policy gradient)
 - **Controller**: LSTM with 274K parameters
-- **Iterations**: 100 planned
-- **Estimated time**: 10-15 hours (GPU), 50-70 hours (CPU)
-- **Purpose**: Discover augmentation policies with F1 > 0.5756
+- **Iterations**: 100 recorded
+- **Best search validation F1**: 0.89306 (proxy-model reward)
+- **Purpose**: Discover augmentation policies; final test value reported separately
 
 ---
 
 ## ❓ Updated Q&A
 
 **Q: Which models did you use?**
-> "Two models: ProxyCNN with 393K parameters for RL search - it's fast, trains in 60 seconds. ResNet-18 with 11.2M parameters for final classification - it's deeper and more accurate."
+> "ProxyCNN is the model used for fast policy search. ResNet-18 is the larger evaluation model; the owner-reported held-out test F1 is 0.91234, with original run artifacts unavailable."
 
 **Q: What accuracy did you achieve?**
-> "Currently, best baseline is 67.8% accuracy with F1 score of 0.5756 using ProxyCNN and no augmentation. After RL search and final ResNet-18 training, I expect 70-78% accuracy with F1 of 0.65-0.75."
+> "The recorded ProxyCNN baseline has validation F1 0.5756. The project owner reports a ResNet-18 held-out test F1 of 0.91234; original result files, accuracy, and run configuration are unavailable."
 
 **Q: How much improvement?**
-> "Baseline best: F1 = 0.5756. Expected after RL: F1 = 0.60 with ProxyCNN (+4%), and F1 = 0.70 with ResNet-18 (+22%). That's significant improvement by discovering dataset-specific augmentations."
+> "The ProxyCNN validation baseline is 0.5756. The owner-reported ResNet-18 test F1 is 0.91234, but these values use different models and splits and should not be interpreted as a measured improvement."
 
 **Q: Why two models?**
 > "ProxyCNN is 28× smaller and 9× faster - perfect for evaluating hundreds of policies during RL search. ResNet-18 is the final production model with higher capacity for better accuracy."
