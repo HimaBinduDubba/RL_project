@@ -219,7 +219,7 @@ policies for Indian art classification."
 
 [Show policy structure]
 [Show comparison chart]
-[Emphasize 2.3% improvement]
+[Explain the 0.371 → 0.89306 proxy validation search progress and report the owner-supplied ResNet-18 test F1 of 0.91234; note that original run artifacts are unavailable.]
 [Conclude with implications]
 ```
 
@@ -274,8 +274,8 @@ policies for Indian art classification."
 - "100 iterations, 1000 policies tested"
 
 ### Results
-- "Discovered policy: F1 = 0.5891"
-- "2.3% improvement over baseline"
+- "Best search score: F1 = 0.893 (best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search))"
+- "Owner-reported ResNet-18 test F1: 0.91234; original run artifacts and paired baseline details unavailable"
 - "Learned to prefer geometric transforms"
 - "Learned to avoid aggressive modifications"
 

@@ -323,8 +323,8 @@ combined with Brightness at 70% probability and magnitude 4.
 
 [Point to comparison chart]
 
-And most importantly - it WINS! The RL discovered policy achieved 
-F1 = 0.5891, beating the best baseline of 0.5756.
+Over 100 iterations the RL search score rose from 0.371 to 0.893.
+That is a search-time validation score. The project owner separately reports a ResNet-18 held-out test F1 of 0.91234; the original final-run files and paired baseline details were lost.
 
 This proves that RL can discover better augmentation strategies than 
 traditional methods!"
@@ -382,7 +382,7 @@ traditional methods!"
 1. **Section 2:** "See? This is what each augmentation does"
 2. **Section 3:** "No augmentation won - that's why RL is needed!"
 3. **Section 4:** "Watch it learn - green goes UP, red goes DOWN!"
-4. **Section 6:** "RL discovered this and it BEATS the baseline!"
+4. **Section 6:** "The search reached 0.893; the final comparison is next."
 
 ---
 

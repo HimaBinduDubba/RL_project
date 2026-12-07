@@ -132,7 +132,7 @@ You built a **smart system** that uses **Artificial Intelligence** to automatica
 **What it shows**: The final discovered policy and how it compares
 
 **What to say**:
-> "After 100 iterations of search, the RL system discovered an optimal augmentation policy that achieves F1 = 0.5891, which beats our baseline of 0.5756."
+> "After 100 iterations, the RL search reached a best search-time validation F1 (ProxyCNN reward) of 0.89306. Separately, the project owner reports a ResNet-18 held-out test F1 of 0.91234. The original final-run files were lost, so the test setup and paired baseline comparison cannot be independently checked from this checkout."
 
 **The policy structure**:
 - **5 sub-policies** (expandable sections)
@@ -155,8 +155,7 @@ You built a **smart system** that uses **Artificial Intelligence** to automatica
 
 2. **Performance Comparison bar chart**:
    - **Green bars**: All baseline methods (performed poorly)
-   - **Blue bar**: RL-discovered policy (highest!)
-   - Shows **2.3% improvement** over best baseline
+   - The RL search score is not plotted against these: it is measured with a different model and data size
 
 **What to say**:
 > "The RL system automatically learned that for Indian paintings, moderate geometric transformations and color adjustments work well, while operations like Cutout that remove parts of the image are harmful - because artistic details matter in Indian art."
@@ -187,7 +186,7 @@ Go to Section 4 (RL Learning):
 
 ### **Minute 5: Final Results**
 Go to Section 5 (Best Policy):
-> "The system discovered this policy that achieves F1 = 0.5891, beating the baseline. Look at the comparison chart - RL outperforms all standard methods."
+> "The search validation score climbed from 0.371 to 0.89306 over 100 iterations. The project owner reports a ResNet-18 test F1 of 0.91234; original artifacts and paired baseline details are unavailable."
 
 ---
 
@@ -203,7 +202,7 @@ Go to Section 5 (Best Policy):
 > "72 baseline experiments took [X hours]. The RL search with 100 iterations would take approximately [Y hours] on the full dataset."
 
 **Q: What's the practical impact?**
-> "A 2.3% improvement in F1 score means better classification accuracy. For a cultural heritage application, this could mean better cataloging, search, and preservation of Indian art."
+> "If the paired test confirms an improvement, better classification would help cataloguing, search and preservation of Indian art. So far we've shown that standard augmentations hurt this dataset, and the RL search is a way to find ones that don't."
 
 **Q: What is REINFORCE?**
 > "It's a specific RL algorithm - Policy Gradient method. It directly learns a probability distribution over augmentation operations and updates based on performance feedback."
@@ -250,7 +249,7 @@ Go to Section 5 (Best Policy):
 ## Summary
 
 **Your project in one sentence:**
-> "Built an AI system that uses Reinforcement Learning to automatically discover optimal image augmentation strategies for Indian paintings classification, achieving 2.3% improvement over standard methods."
+> "Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the proxy search validation score rose from 0.371 to 0.893. The owner reports a ResNet-18 test F1 of 0.91234, with original comparison files unavailable."
 
 **Key achievements:**
 1. ✅ Implemented complete RL pipeline (12 stages)

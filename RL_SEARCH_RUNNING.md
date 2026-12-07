@@ -94,7 +94,7 @@ Iteration 20:
 ├─ Evaluate each
 ├─ Rewards: [0.57, 0.59, 0.58, ...]
 ├─ Update controller
-└─ Best so far: ~0.59 ✅ (beats baseline 0.5756!)
+└─ Best so far: (illustrative; actual 100-iteration GPU run ended at 0.893 search score)
 ```
 
 ---

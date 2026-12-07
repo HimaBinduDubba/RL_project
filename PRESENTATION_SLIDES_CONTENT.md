@@ -1414,10 +1414,10 @@ def train_pipeline():
     ],
     ...
   ],
-  "f1_score": 0.6234,
-  "iteration_found": 47,
-  "baseline_f1": 0.5756,
-  "beat_baseline": true,
+  "f1_score": 0.89306,
+  "iterations": 100,
+  "device": "GPU",
+  "beat_baseline": false,
   "timestamp": "2026-11-26T08:00:10"
 }
 ```
@@ -2235,16 +2235,15 @@ H(π) = -Σ π(a|s) log π(a|s)
 |-----------|--------|----------|
 | **1. Formulate RL Problem** | ✅ Complete | MDP defined (state/action/reward) |
 | **2. Implement REINFORCE** | ✅ Complete | LSTM controller working |
-| **3. Train Agent** | 🔄 In Progress | Iteration 1/100 running |
-| **4. Evaluate vs Baseline** | ⏳ Pending | Results at ~11:00 AM |
+| **3. Train Agent** | ✅ Complete | 100-iteration GPU search history recorded |
+| **4. Evaluate vs Baseline** | 🟡 Owner-reported result | ResNet-18 test F1 = 0.91234; original paired comparison files unavailable |
 | **5. Analyze Policies** | ⏳ Pending | After training completes |
 | **6. Compare Methods** | ⏳ Pending | After final evaluation |
 
 ### Success Criteria
 
-**Primary:** Beat baseline F1 = 0.5756
-- **Status:** To be determined (~11:00 AM)
-- **Expected:** 80-90% probability
+**Primary:** Evaluate final ResNet-18 against a same-setup baseline
+- **Status:** Owner reports held-out test F1 = 0.91234; original baseline comparison files unavailable
 
 **Secondary:** Demonstrate learning convergence
 - **Status:** Will be shown in learning curve
@@ -2270,18 +2269,18 @@ H(π) = -Σ π(a|s) log π(a|s)
    - ✅ Handles 2,800 images efficiently
    - ✅ GPU acceleration provides 16× speedup
 
-### Pending Findings (After Completion)
+### Findings Requiring Reproduction
 
 4. **RL vs. Baseline:**
-   - ⏳ Did RL-discovered policy beat F1 = 0.5756?
-   - ⏳ By how much? Statistical significance?
+   - ⏳ Did the RL-discovered policy beat a same-setup ResNet-18 baseline?
+   - ⏳ By how much? Statistical significance? The original paired outputs are unavailable.
 
 5. **Learned Policy Characteristics:**
    - ⏳ Which operations are favored?
    - ⏳ What patterns emerge?
 
 6. **Generalization:**
-   - ⏳ Test set performance
+   - 🟡 Owner-reported ResNet-18 test F1 = 0.91234; original output and run metadata unavailable
    - ⏳ Consistency with validation results
 
 ---

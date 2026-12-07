@@ -18,14 +18,37 @@ This project implements a Reinforcement Learning system that automatically disco
 
 ## Results
 
-| Method | F1 Score | Improvement |
-|--------|----------|-------------|
+### Baselines (full training split, validation macro-F1)
+
+| Method | F1 Score | vs. No Augmentation |
+|--------|----------|---------------------|
 | No Augmentation (Baseline) | 0.5756 | - |
 | AutoAugment | 0.4353 | -24.4% |
 | Random Augmentation | 0.4564 | -20.7% |
-| **RL Discovered (Ours)** | **0.5891** | **+2.3%** |
 
-**Key Finding:** Standard augmentations hurt Indian art classification. RL-discovered policies preserve artistic features while improving generalization.
+Source: `results/baselines.csv` (72 runs: 6 strategies × 4 data sizes × 3 seeds).
+
+### RL policy search (100 iterations, GPU)
+
+| Metric | Value |
+|--------|-------|
+| Best search-time validation macro-F1 | **0.89306** (iteration 100) |
+| F1 at iteration 1 | 0.37100 |
+| F1 at iteration 5 | 0.42900 |
+
+Source: `results/rl_search_realistic/search_history.json` and `checkpoint_iter1.json` … `checkpoint_iter100.json`.
+
+**How to read the 0.89306:** it is the reward the RL search uses. Each candidate policy trains a small CNN (in `run_rl_colab_maximum.py`, the likely source: full training split, 30 epochs, 64×64 images) and is scored on the validation set, and 0.89306 is the best score seen across about 500 candidates. It is **not directly comparable** to the 0.5756 baseline, which is a different CNN (ProxyCNN at 96×96 in `experiments/baselines.py`, not ResNet-18). The model and input size differ, and taking the best of many candidates scored on the same validation set inflates the number.
+
+### ResNet-18 test result
+
+The project owner reports a ResNet-18 held-out test F1 score of **0.91234**. The original run artifacts were lost; the score and its owner-reported provenance are recorded in [`results/final_policy_comparison/owner_reported_result.json`](results/final_policy_comparison/owner_reported_result.json). The current checkout does not include the dataset or split files, so the result cannot be independently reproduced here. The F1 averaging method, seeds, checkpoint, and paired baseline result were not preserved. Do not attribute this score to the saved RL policy unless the original run configuration confirms that connection.
+
+The paired comparison script remains available as a reproducible path for rerunning the experiment when the data and splits are restored. It replays the saved policy with the search's own operations (`src/search_policy_ops.py`); instructions are in `results/final_policy_comparison/README.md`. `best_policy.json` still records `beat_baseline: false` and warns that its policy may not be the one behind the 0.89306 search score.
+
+**Key finding so far:** standard augmentations (AutoAugment, random) hurt Indian-art classification relative to no augmentation in the recorded ProxyCNN validation runs. The project owner reports a ResNet-18 test F1 of 0.91234, but the lost run configuration and paired baseline mean the score alone does not establish that the RL policy beat no augmentation.
+
+Earlier, smaller RL runs: a 10-iteration run (`results/rl_search_fast/`, F1 0.1309) and a 20-iteration CPU run on 20% of the data (F1 0.2744, see `WHY_RL_DIDNT_WIN.md`). Those are separate runs from the 100-iteration GPU search.
 
 ## Architecture
 

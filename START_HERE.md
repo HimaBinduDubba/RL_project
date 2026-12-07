@@ -79,7 +79,7 @@ Now you've seen everything. Time to understand it...
 - "Section 4: RL Learning Process"
 - "Section 5: Best Policy Results"
 
-**Key concept**: RL system tries different policies, learns what works, and discovers a policy that beats the baseline (F1 = 0.5891).
+**Key concept**: RL system tries different policies, learns what works, and keeps the best one. The 100-iteration GPU search reached validation F1 = 0.89306 on its proxy model. The project owner reports a ResNet-18 held-out test F1 of 0.91234; original run files are unavailable, so configuration and paired baseline details cannot be independently checked.
 
 ### Phase 3: Understand Augmentations (5 min)
 **Read**: `HOW_TO_DEMO_GUIDE.md` - Section:
@@ -94,8 +94,8 @@ Now you've seen everything. Time to understand it...
 - 2,800 images, 14 classes
 - 72 baseline experiments
 - Best baseline: 0.5756 (none)
-- RL discovered: 0.5891
-- 2.3% improvement
+- RL best search score: 0.893 (not directly comparable to 0.5756)
+- ResNet-18 test F1: 0.91234 (owner-reported; original result files unavailable)
 
 ---
 
@@ -117,7 +117,7 @@ Keep `DEMO_CHEAT_SHEET.md` open on another screen or printed next to you!
 
 If someone asks "What did you build?" say:
 
-> **"I built an AI system using Reinforcement Learning to automatically discover optimal image augmentation strategies for Indian paintings classification, achieving 2.3% improvement over standard methods."**
+> **"Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the proxy search validation score rose from 0.371 to 0.89306. The project owner reports a ResNet-18 test F1 of 0.91234; original run artifacts are unavailable."**
 
 ---
 
@@ -162,12 +162,12 @@ Can you answer these?
 - [ ] How many art styles? (14)
 - [ ] How many baseline experiments? (72)
 - [ ] Best baseline F1 score? (0.5756)
-- [ ] RL discovered F1 score? (0.5891)
+- [ ] Best RL search score? (0.893, validation, ProxyCNN)
 - [ ] Which baseline strategy worked best? (none)
 - [ ] Why did standard augmentations fail? (distorts artistic features)
 - [ ] What RL algorithm did you use? (REINFORCE)
 - [ ] How many augmentation operations? (17)
-- [ ] What improvement did RL achieve? (2.3%)
+- [ ] Why isn't the search score directly comparable to the baseline? (different model, data size, best-of-many on validation)
 
 If you can answer all these, you're ready!
 
@@ -215,7 +215,7 @@ You have these files in your project:
 2. ✅ You ran 72 proper baseline experiments
 3. ✅ You found a counterintuitive result (no aug best)
 4. ✅ You built a complete RL system from scratch
-5. ✅ You achieved measurable improvement (2.3%)
+5. ✅ Your RL search improved its score from 0.371 to 0.893 over 100 iterations
 6. ✅ You created professional documentation and demo
 
 **This is impressive work!** You built a complete research-grade system end-to-end.
@@ -230,7 +230,7 @@ You have these files in your project:
 - [ ] Have `DEMO_CHEAT_SHEET.md` printed or on another screen
 - [ ] Clicked through all 5 sections to see what's there
 - [ ] Tried "Run Simulation" button (Section 4)
-- [ ] Memorized key numbers (2800, 14, 72, 0.5756, 0.5891, 2.3%)
+- [ ] Memorized key numbers (2800, 14, 72, 0.5756, 0.893)
 - [ ] Can explain why standard augmentation failed
 - [ ] Know your one-sentence summary
 

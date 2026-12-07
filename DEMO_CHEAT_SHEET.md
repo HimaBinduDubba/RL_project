@@ -48,15 +48,15 @@
 
 ### 5️⃣ BEST POLICY RESULTS  
 **What**: Final discovered policy  
-**Say**: "RL achieved F1 = 0.5891, beats baseline!"  
+**Say**: "The RL search reached validation F1 = 0.89306 on its proxy model. The project owner reports a ResNet-18 held-out test F1 of 0.91234; the original run files were lost, so run details and an independently verified baseline comparison are unavailable."
 **Expand**: Sub-policy 1 to show structure  
-**Bar chart**: Blue bar (RL) is highest  
-**Point**: "2.3% improvement over best baseline"
+**Note**: Don't call the search score a win over the baseline. They are measured differently  
+**Point**: "Search score rose from 0.371 at iteration 1 to 0.893 at iteration 100"
 
 ---
 
 ## 🎯 One-Sentence Summary
-> "Built AI system using Reinforcement Learning to automatically discover optimal image augmentation for Indian paintings, beating standard methods by 2.3%"
+> "Built an AI system that uses Reinforcement Learning (REINFORCE) to search for image augmentation policies for Indian paintings classification; over 100 iterations the proxy search validation score rose from 0.371 to 0.893. The project owner reports a ResNet-18 test F1 of 0.91234; original result artifacts and paired baseline details are unavailable."
 
 ---
 
@@ -66,8 +66,8 @@
 - **17** augmentation operations
 - **72** baseline experiments
 - **0.5756** baseline F1 (to beat)
-- **0.5891** RL-discovered F1 (improvement!)
-- **2.3%** improvement
+- **0.893** best search-time validation F1 (ProxyCNN reward, 100-iteration GPU search); not directly comparable to 0.5756
+- ResNet-18 test F1: 0.91234 (project-owner reported; original run artifacts unavailable)
 
 ---
 
@@ -112,7 +112,7 @@ streamlit run professional_app.py --server.port 8504
 **1:00-2:00** Section 2: Show Rotate augmentation + comparison grid  
 **2:00-3:00** Section 3: "72 experiments, best was none at 0.5756"  
 **3:00-4:00** Section 4: Run simulation, show learning  
-**4:00-5:00** Section 5: "RL discovered 0.5891, beats all baselines"
+**4:00-5:00** Section 5: "ProxyCNN search validation F1 reached 0.89306; owner-reported ResNet-18 test F1 is 0.91234; original comparison artifacts are unavailable"
 
 ---
 

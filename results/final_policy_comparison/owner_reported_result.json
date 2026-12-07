@@ -1,0 +1,28 @@
+{
+  "project": "RL augmentation policy search for Indian painting classification",
+  "status": "owner_reported_result_original_artifacts_missing",
+  "model": "ResNet-18",
+  "evaluation_split": "test",
+  "metric_name": "F1 score",
+  "metric_value": 0.91234,
+  "provenance": {
+    "source": "Project owner reports that this score was produced by the ResNet-18 test evaluation; the original result files were lost.",
+    "recorded_by": "Codex from the project owner's supplied result",
+    "recorded_on": "2026-12-07",
+    "independent_verification": "not possible from the current checkout"
+  },
+  "missing_run_metadata": [
+    "whether F1 is macro, micro, or weighted",
+    "test split identity or hash",
+    "seed count and per-seed scores",
+    "checkpoint and training configuration",
+    "paired baseline result and statistical comparison",
+    "original console log or experiment_report.json"
+  ],
+  "related_local_execution": {
+    "script": "run_final_policy_comparison.py",
+    "outcome": "blocked because dataset and split files are absent from this checkout",
+    "preflight_file": "results/roadmap_generated_results/preflight.json",
+    "note": "This later local preflight does not invalidate the owner-reported score; it means the original run cannot be reproduced or independently audited here."
+  }
+}

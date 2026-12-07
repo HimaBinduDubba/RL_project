@@ -1,0 +1,22 @@
+{
+  "status": "blocked",
+  "timestamp_local": "2026-12-07 14:36:53",
+  "torch": "2.5.1+cu121",
+  "cuda_available": false,
+  "arms": [
+    "baseline",
+    "policy",
+    "autoaugment",
+    "randaugment",
+    "trivialaugment"
+  ],
+  "policy_file": "results\\rl_search_realistic\\best_policy.json",
+  "policy_semantics": "search",
+  "epochs": 30,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "error": "No split files in C:\\Users\\dines\\OneDrive\\Pictures\\RL\\RL_project\\data\\splits. Pass --data-root pointing at the folder that contains one sub-folder per painting style."
+}

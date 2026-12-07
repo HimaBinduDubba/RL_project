@@ -189,7 +189,7 @@ print(best_policy)
 
 **Example output:**
 ```
-Best Policy Found (F1 = 0.5891):
+Best Policy Found (illustrative example):
 
 Sub-policy 1:
   Rotate(prob=0.8, magnitude=6)
@@ -324,7 +324,7 @@ Controller becomes confident:
 - Rarely uses Cutout, Invert, Solarize
 - Fine-tunes probabilities and magnitudes
 F1 scores: 0.40 - 0.58
-Best so far: 0.59 (BEATS BASELINE!)
+Best so far: 0.59 (illustrative)
 ```
 
 ---

@@ -177,7 +177,7 @@ python -c "import json; print(json.load(open('results/rl_search_realistic/best_p
 ### Option B: Train Final Model
 - Takes 1 hour
 - ResNet-18 on full data
-- Expected F1: ~0.60-0.65
+- Owner-reported ResNet-18 test F1: 0.91234 (original run artifacts unavailable)
 - **Command:** `python train_final_model.py`
 
 ### Option C: Extended RL Search

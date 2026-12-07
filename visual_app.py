@@ -629,9 +629,9 @@ elif "🎓 6. See Final Best Policy" in demo_choice:
     st.markdown("---")
     
     # Simulated best policy
-    st.subheader("🏆 Example: Best Policy Found")
+    st.subheader("🏆 Example: Policy Structure (illustrative)")
     
-    st.success("**F1 Score: 0.5891** (Beats baseline of 0.5756! 🎉)")
+    st.info("**Recorded search result:** best search-time validation F1 = 0.89306 (ProxyCNN reward, 100-iteration GPU search). The policy below is an illustrative example, not the verified winning policy.")
     
     # Display policy
     policy = [
@@ -680,21 +680,20 @@ elif "🎓 6. See Final Best Policy" in demo_choice:
     st.subheader("📈 Comparison with Baselines")
     
     comparison_data = {
-        'Strategy': ['No Augmentation', 'AutoAugment', 'Random', 'TrivialAugment', 
-                    'RL Discovered (Best)'],
-        'F1 Score': [0.5756, 0.4353, 0.4564, 0.4519, 0.5891],
-        'Type': ['Baseline', 'Baseline', 'Baseline', 'Baseline', 'RL']
+        'Strategy': ['No Augmentation', 'AutoAugment', 'Random', 'TrivialAugment'],
+        'F1 Score': [0.5756, 0.4353, 0.4564, 0.4519],
+        'Type': ['Baseline', 'Baseline', 'Baseline', 'Baseline']
     }
     
     df_comp = pd.DataFrame(comparison_data)
     
     fig = px.bar(df_comp, x='Strategy', y='F1 Score', color='Type',
-                title='RL vs Baselines - Performance Comparison',
+                title='Baseline Strategies - Validation F1 (full training split)',
                 color_discrete_map={'Baseline': 'lightblue', 'RL': 'green'})
     fig.update_layout(height=400)
     st.plotly_chart(fig, use_container_width=True)
     
-    st.success("🎉 **RL Discovered Policy WINS!** Beat the best baseline by 2.3%")
+    st.info("The RL search score (0.89306) comes from a different CNN setup and is the best of about 500 candidates scored on the validation set, so it is not directly comparable to these baselines. The project owner reports a ResNet-18 held-out test F1 of 0.91234. Original run files were lost; see results/final_policy_comparison/owner_reported_result.json for provenance and missing metadata.")
     
     st.markdown("---")
     
@@ -705,14 +704,13 @@ elif "🎓 6. See Final Best Policy" in demo_choice:
     
     with col1:
         st.markdown("""
-        ### ✅ Success Criteria Met
+        ### Reported Result
         
-        - ✓ RL policy beats no-augmentation baseline
-        - ✓ RL policy beats all hand-crafted methods
-        - ✓ Discovered non-obvious operation combinations
-        - ✓ Learned optimal parameters automatically
+        - Project owner reports ResNet-18 held-out test F1 = 0.91234
+        - Original final-run artifacts and paired baseline details are unavailable
+        - The 0.89306 RL search score is a separate proxy-model validation result
         
-        **This proves:** RL can discover better augmentation strategies than humans!
+        See results/final_policy_comparison/owner_reported_result.json for provenance.
         """)
     
     with col2:

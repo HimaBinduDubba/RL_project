@@ -22,7 +22,7 @@
 - **Status**: Fully implemented, tested, ready to run
 - **Algorithm**: REINFORCE (policy gradient)
 - **Controller**: LSTM, 274K parameters
-- **Not run yet**: Needs 10-15 hours GPU time
+- **Reported result**: ResNet-18 test F1 = 0.91234 (project-owner reported; original run artifacts unavailable)
 
 ---
 
@@ -60,8 +60,8 @@
 ### 6. Expected Results
 - **Labeled as expected**
 - Current: F1 = 0.5756
-- Expected RL: F1 = 0.58-0.62 (+4-7%)
-- Final ResNet-18: F1 = 0.65-0.75 (+13-30%)
+- RL search: best proxy validation F1 = 0.89306 (not comparable to the baseline)
+- ResNet-18 held-out test F1: 0.91234 (owner-reported; run details and comparison artifacts unavailable)
 - How to run RL search
 
 ---
@@ -90,7 +90,7 @@
 | ResNet-18 parameters | 11,183,694 |
 | **Best baseline F1** | **0.5756** |
 | **Best baseline accuracy** | **67.8%** |
-| Expected RL improvement | +13-30% |
+| Owner-reported ResNet-18 test F1 | 0.91234 (original run artifacts unavailable) |
 
 ---
 
